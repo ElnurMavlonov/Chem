@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Chem}",
+            "name": "Debug PeriodicTableApp",
+            "target": "PeriodicTableApp",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug PeriodicTableApp"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Chem}",
+            "name": "Release PeriodicTableApp",
+            "target": "PeriodicTableApp",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release PeriodicTableApp"
+        }
+    ]
+}
