@@ -4,6 +4,7 @@ import SwiftUI
 enum AppBranding {
     static let appName = "Periodic Atlas"
     static let appSubtitle = "Explore all 118 elements"
+    static let appMonogram = "PA"
 }
 
 extension ElementCategory {
@@ -53,34 +54,43 @@ struct AppLogoView: View {
 
     var body: some View {
         ZStack {
-            RoundedRectangle(cornerRadius: size * 0.26, style: .continuous)
+            RoundedRectangle(cornerRadius: size * 0.24, style: .continuous)
                 .fill(
                     LinearGradient(
                         colors: [
-                            Color(red: 0.08, green: 0.18, blue: 0.33),
-                            Color(red: 0.08, green: 0.48, blue: 0.62),
-                            Color(red: 0.20, green: 0.69, blue: 0.64),
+                            Color(red: 0.07, green: 0.16, blue: 0.30),
+                            Color(red: 0.04, green: 0.43, blue: 0.58),
+                            Color(red: 0.10, green: 0.70, blue: 0.62),
                         ],
                         startPoint: .topLeading,
                         endPoint: .bottomTrailing
                     )
                 )
 
-            Circle()
-                .stroke(Color.white.opacity(0.34), lineWidth: size * 0.06)
-                .padding(size * 0.17)
+            RoundedRectangle(cornerRadius: size * 0.24, style: .continuous)
+                .strokeBorder(Color.white.opacity(0.16), lineWidth: size * 0.035)
 
             Ellipse()
-                .stroke(Color.white.opacity(0.22), lineWidth: size * 0.035)
-                .rotationEffect(.degrees(25))
-                .padding(size * 0.14)
+                .stroke(Color.white.opacity(0.36), lineWidth: size * 0.06)
+                .rotationEffect(.degrees(-18))
+                .padding(size * 0.12)
 
-            Text("PT")
-                .font(.system(size: size * 0.36, weight: .black, design: .rounded))
+            Ellipse()
+                .stroke(Color.white.opacity(0.20), lineWidth: size * 0.045)
+                .rotationEffect(.degrees(30))
+                .padding(size * 0.16)
+
+            Circle()
+                .fill(Color.white.opacity(0.85))
+                .frame(width: size * 0.1, height: size * 0.1)
+                .offset(x: size * 0.22, y: -size * 0.19)
+
+            Text(AppBranding.appMonogram)
+                .font(.system(size: size * 0.34, weight: .black, design: .rounded))
                 .foregroundStyle(.white)
         }
         .frame(width: size, height: size)
-        .shadow(color: .black.opacity(0.18), radius: 10, y: 6)
+        .shadow(color: .black.opacity(0.22), radius: 12, y: 6)
         .accessibilityHidden(true)
     }
 }

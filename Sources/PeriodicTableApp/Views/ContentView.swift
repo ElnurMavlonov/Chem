@@ -60,11 +60,11 @@ struct ContentView: View {
 
     private var titleBlock: some View {
         HStack(alignment: .center, spacing: 12) {
-            AppLogoView(size: 42)
+            AppLogoView(size: 56)
 
             VStack(alignment: .leading, spacing: 2) {
                 Text(AppBranding.appName)
-                    .font(.title3.weight(.bold))
+                    .font(.title2.weight(.bold))
 
                 Text(AppBranding.appSubtitle)
                     .font(.caption)
